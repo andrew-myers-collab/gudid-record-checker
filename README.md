@@ -1,5 +1,7 @@
 # gudid-record-checker
 
+[![ci](https://github.com/andrew-myers-collab/gudid-record-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/gudid-record-checker/actions/workflows/ci.yml)
+
 ## Problem
 
 Device identifier (UDI-DI) records for the public FDA GUDID database often fail at submission, or go in with
